@@ -8,7 +8,7 @@
 ### 🏈 about me
 - 🎓 [university of georgia]
 - 🔷 [prev @ jpmc]
-- 🎵 [song otw: fire & desire ~ drake]
+- 🎵 [song oty: 4422 ~ drake]
 
 ### 📁 fav repos
 | name | description |
