@@ -16,7 +16,7 @@
 |[`minecraft`](https://github.com/isaiahcampusano/minecraft) | just added passive mobs! New creative/survival game modes for MCv6 |
 | [`the-super`](https://github.com/isaiahcampusano/the-super) | sim of nuclear dynamics – nucleon interactions, fission, and fusion |
 
-
+https://www.chess.com/member/printisaiah
 
 
 
